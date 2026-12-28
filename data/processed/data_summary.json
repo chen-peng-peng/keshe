@@ -1,0 +1,24 @@
+{
+  "dataset": "IMDB Movie Reviews",
+  "source_total": 50000,
+  "removed_duplicates": 428,
+  "total": 49572,
+  "train": 34700,
+  "val": 7436,
+  "test": 7436,
+  "train_label_dist": {
+    "1": 17415,
+    "0": 17285
+  },
+  "val_label_dist": {
+    "1": 3732,
+    "0": 3704
+  },
+  "test_label_dist": {
+    "1": 3732,
+    "0": 3704
+  },
+  "split": "70/15/15 stratified, seed=42",
+  "leakage_control": "deduplicate identical preprocessed texts before splitting",
+  "preprocess": "lower, regex tokenize, stopwords removal, Porter stemming"
+}
