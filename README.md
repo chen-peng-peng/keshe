@@ -156,9 +156,10 @@ python src/evaluate.py --model bilstm
 
 ## 代码仓库
 
-本目录已初始化为 Git 仓库并完成首次提交。推送到 GitHub / Gitee 后，可将公开仓库链接填写在此处：
+本目录已初始化为 Git 仓库并完成提交，远程仓库已推送到 GitHub：
 
-- 远程仓库链接：待填写
+- 远程仓库链接：<https://github.com/chen-peng-peng/keshe>
+- 默认分支：`main`
 
 ## AI 使用声明
 
